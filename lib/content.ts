@@ -129,7 +129,7 @@ export const experience: Role[] = [
     period: "Dec 2024 – Present",
     tags: "In-house, then via Orange Juice from Nov 2025",
     summary:
-      "Premium Swedish underwear and essentials brand selling in 50+ countries. Full-price new-customer growth had stalled since 2022, so I reset the growth model around full-price demand and profitability, delivering the best e-commerce topline result in the company's history.",
+      "Premium Swedish underwear and essentials brand selling in 50+ countries. Full-price new-customer growth had stalled since 2022, so I reset the growth model around full-price demand and profitability, delivering the best e-commerce topline and bottom-line result in the company's history.",
     metricsNote: "Full-price sales: rolling 12 months, Nov 2024 → Nov 2026. CM3 and nCAC: first 12 months vs. prior year.",
     metrics: [
       { value: "+37%", label: "full-price sales", context: "record level, 16% above the 2021 high" },
@@ -155,7 +155,7 @@ export const experience: Role[] = [
       },
       {
         title: "Moved the brand from markdown-led to full-price growth.",
-        text: "Convinced the founders to shift focus from markdown campaigns to scaling what sold at full price. Full-price sales grew 37% to a record level and the full-price share rose from 53% to 68%, while discounted sales fell 26%. Full-price sales to new customers alone grew 48%. This drove the sharp rise in contribution (CM3), contributing to record e-commerce revenue and the strongest bottom-line result since the company was founded.",
+        text: "Convinced the founders to shift focus from markdown campaigns to scaling what sold at full price. Full-price sales grew 37% to a record level and the full-price share rose from 53% to 68%, while discounted sales fell 26%. Full-price sales to new customers alone grew 48%. This drove the sharp rise in contribution (CM3), contributing to the strongest bottom-line result since the company was founded.",
       },
       {
         title: "Turned creative into a new-customer engine.",
