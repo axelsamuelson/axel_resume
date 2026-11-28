@@ -155,7 +155,7 @@ export const experience: Role[] = [
       },
       {
         title: "Moved the brand from markdown-led to full-price growth.",
-        text: "Convinced the founders to shift focus from markdown campaigns to scaling what sold at full price. Full-price sales grew 37% to a record level and the full-price share rose from 53% to 68%, while discounted sales fell 26%. Full-price sales to new customers alone grew 48%. This drove the sharp rise in contribution (CM3), contributing to the strongest bottom-line result since the company was founded.",
+        text: "Convinced the founders to shift focus from markdown campaigns to scaling what sold at full price. Full-price sales grew 37% to a record level and the full-price share rose from 53% to 68%, while discounted sales fell 26%. Full-price sales to new customers alone grew 48%. This drove the sharp rise in contribution (CM3), contributing to record e-commerce revenue and the strongest bottom-line result since the company was founded.",
       },
       {
         title: "Turned creative into a new-customer engine.",
