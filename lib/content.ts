@@ -129,7 +129,7 @@ export const experience: Role[] = [
     period: "Dec 2024 – Present",
     tags: "In-house, then via Orange Juice from Nov 2025",
     summary:
-      "Premium Swedish underwear and essentials brand selling in 50+ countries. Full-price new-customer growth had stalled since 2022, so I reset the growth model around full-price demand and profitability.",
+      "Premium Swedish underwear and essentials brand selling in 50+ countries. Full-price new-customer growth had stalled since 2022, so I reset the growth model around full-price demand and profitability, delivering the best e-commerce topline result in the company's history.",
     metricsNote: "Full-price sales: rolling 12 months, Nov 2024 → Nov 2026. CM3 and nCAC: first 12 months vs. prior year.",
     metrics: [
       { value: "+37%", label: "full-price sales", context: "record level, 16% above the 2021 high" },
