@@ -133,7 +133,7 @@ export const experience: Role[] = [
     metricsNote: "Full-price sales: rolling 12 months, Nov 2024 → Nov 2026. CM3 and nCAC: first 12 months vs. prior year.",
     metrics: [
       { value: "+37%", label: "full-price sales", context: "record level, 16% above the 2021 high" },
-      { value: "+27%", label: "absolute contribution (CM3)", context: "CM3 margin +10 pp, net sales flat (−2%)" },
+      { value: "+27%", label: "absolute contribution (CM3)", context: "CM3 margin +10 pp" },
       { value: "−42%", label: "nCAC", context: "aMER +72% on 48% lower media spend" },
     ],
     how: [
